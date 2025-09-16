@@ -8,8 +8,37 @@
     <script src="script.js" defer></script>
 </head>
 <body>
-    <div id="Container">
-        
-    </div>
+    <button id="modalBtn">add Book</button>
+    <div id="container"></div>
+    <dialog id="modal">
+        <form method="dialog" id="bookForm">
+            <div>
+                <label for="title">Title<span>:</span></label>
+                <br>
+                <input type="text" name="titleInput" id="title">
+            </div>
+            <div>
+                <label for="author">Author<span>:</span></label>
+                <br>
+                <input type="text" name="authorInput" id="author">
+            </div>
+            <div>
+                <label for="pages">Pages<span>:</span></label>
+                <br>
+                <input type="text" name="pagesInput" id="pages">
+            </div>
+            <fieldset>
+                <legend>Have you read this book?</legend>
+                <div>
+                    <label for="yes">Yes<span>:</span></label>
+                    <input type="checkbox" name="yesCheck" id="yes">
+
+                    <label for="no">No<span>:</span></label>
+                    <input type="checkbox" name="noCheck" id="no">
+                </div>
+            </fieldset>
+            <button type="submit" id="closeModal">Close</button>
+        </form>
+    </dialog>
 </body>
 </html>

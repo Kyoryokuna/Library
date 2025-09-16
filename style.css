@@ -1,36 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Asimovian&display=swap');
+
+:root {
+    --primary-color: #95A78D;
+    --secondary-color: #B6CEB4;
+    --extra-color: #D9E9CF;
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: "Asimovian", sans-serif;
+    color: var(--extra-color);
 }
 
 body {
     height: 100vh;
-    background: lightseagreen;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    grid-template-rows: 1fr repeat(2, 2fr) 1fr;
-}
-
-#Container {
-    border-radius: 14px;
-    box-shadow: 4px 5px 2.5px;
-    background: lightseagreen;
-    border: 2px solid black;
-    grid-area: 2 / 2 / 4 / 4;
     display: flex;
+    flex-direction: column;
+    justify-content: space-around;
     align-items: center;
-    overflow: scroll;
-    padding-left: 18px;
-    gap: 15px;
+    background: var(--primary-color);
 }
 
-.Card {
-    width: 40%;
-    height: 90%;
-    border-radius: 14px;
-    background: white;
-    border: 4px solid gold;
-    color: white;
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+#modalBtn {
+    height: 50px;
+    width: 80px;
+    background: var(--secondary-color);
+    border: 1px solid var(--extra-color);
+    border-radius: 10px;
+}
+
+#modalBtn:hover {
+    box-shadow: black 0px 2px 4px;
+}
+
+#modal {
+    height: 500px;
+    width: 400px;
+    justify-self: center;
+    align-self: center;
+    border: 1px solid black;
+    border-radius: 10px;
+    background: var(--secondary-color);
+}
+
+
+
+form {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+}
+
+fieldset {
+    width: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
 }
